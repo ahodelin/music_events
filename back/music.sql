@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict dvPrY2irK9VDRQK7M3IIid2MivgqOc2DhYxCjHaG6unOA4rbf9kxSxygUVqdHlL
+\restrict yHbGQfHd2b7b2XsV5onHaaNDABitPZazFhVOPUSoIuV2p2oPKDPxRfA1wotHxm9
 
 -- Dumped from database version 18.6 (Ubuntu 18.6-1.pgdg24.04+2)
 -- Dumped by pg_dump version 18.6 (Ubuntu 18.6-1.pgdg24.04+2)
@@ -8747,6 +8747,7 @@ bb93310a20f887ce4d448fc19c551ebd	d25334037d936d3257f794a10bb3030f
 7273f43370c997e670042405c252b5b5	d25334037d936d3257f794a10bb3030f
 7273f43370c997e670042405c252b5b5	01e235971bd05c9f5e6cbf551b96172e
 7273f43370c997e670042405c252b5b5	3593526a5f465ed766bafb4fb45748a2
+e6624ef1aeab84f521056a142b5b2d12	f3dcdca4cd0c83a5e855c5434ce98673
 \.
 
 
@@ -9630,5 +9631,5 @@ REFRESH MATERIALIZED VIEW music.mv_musical_info;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict dvPrY2irK9VDRQK7M3IIid2MivgqOc2DhYxCjHaG6unOA4rbf9kxSxygUVqdHlL
+\unrestrict yHbGQfHd2b7b2XsV5onHaaNDABitPZazFhVOPUSoIuV2p2oPKDPxRfA1wotHxm9
 
