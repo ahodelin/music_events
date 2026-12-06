@@ -1,1 +1,1 @@
-const musicData_Summary = {"total_events":377,"total_bands_seen":1395,"total_money_spent":25756.900};
+const musicData_Summary = {"total_events":378,"total_bands_seen":1397,"total_money_spent":25849.500};
