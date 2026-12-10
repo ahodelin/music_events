@@ -1,0 +1,25 @@
+{
+  "event": {
+    "name": "Endseeker - Farewell-Show 2026",
+    "date": "2026-12-12",
+    "placeName": "Hamburg (Knust)",
+    "persons": 2,
+    "price": 0.0,
+    "duration": 0,
+    "note": null
+  },
+  "bands": [
+    {
+      "name": "Endseeker",
+      "isNew": false
+    },
+    {
+      "name": "Stillbirth",
+      "isNew": false
+    },
+    {
+      "name": "Slaughterday",
+      "isNew": false
+    }
+  ]
+}
