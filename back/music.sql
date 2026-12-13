@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict yHbGQfHd2b7b2XsV5onHaaNDABitPZazFhVOPUSoIuV2p2oPKDPxRfA1wotHxm9
+\restrict 7VrtfcuiRy1C67SnNuVvsFZHPGeTEmRUsJmzBlt9Olz9m4k8Aw2rRW6vN9AV6Sn
 
--- Dumped from database version 18.6 (Ubuntu 18.6-1.pgdg24.04+2)
--- Dumped by pg_dump version 18.6 (Ubuntu 18.6-1.pgdg24.04+2)
+-- Dumped from database version 18.7 (Ubuntu 18.7-0ubuntu0.26.04.1)
+-- Dumped by pg_dump version 18.7 (Ubuntu 18.7-0ubuntu0.26.04.1)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -1397,6 +1397,7 @@ f36d12db5b507669b5d9190be7d05155	Basel (Kuppel)	CHE
 fca80790e0db1079b69a2f116d86b0c1	Piberstein (Burg Piberstein)	AUT
 10c159c6d0e7cf04eae6696250d0b8bc	Heinrichsthal (Sportgelände)	DEU
 568db232427a827c11f56b123ef95fdb	Hirschaid (Jahnhalle)	DEU
+0683970416d1a0af9afaabefc4eb24f2	Hamburg (Knust)	DEU
 \.
 
 
@@ -2073,7 +2074,6 @@ d29c61c11e6b7fb7df6d5135e5786ee1	Tortharry	y	t	\N
 f7910d943cc815a4a0081668ac2119b2	Monasteries	y	t	\N
 955a5cfd6e05ed30eec7c79d2371ebcf	Côte D' Aver	y	t	\N
 03201e85fc6aa56d2cb9374e84bf52ca	Vomit the Soul	y	t	\N
-e7a227585002db9fee2f0ed56ee5a59f	Endseeker	y	t	\N
 bc111d75a59fe7191a159fd4ee927981	Wormed	y	t	\N
 017e06f9b9bccafa230a81b60ea34c46	Beheaded	y	t	\N
 22c2fc8a3a81503d40d4e532ac0e22ab	Shores of Lunacy	y	t	\N
@@ -2113,6 +2113,7 @@ bcf744fa5f256d6c3051dd86943524f6	Horns of Domination	y	t	\N
 384712ec65183407ac811fff2f4c4798	Algebra	y	t	\N
 a76c5f98a56fc03100d6a7936980c563	Comaniac	y	t	\N
 66cc7344291ae2a297bf2aa93d886e22	Cryptosis	y	t	\N
+e7a227585002db9fee2f0ed56ee5a59f	Endseeker	y	f	\N
 34ca5622469ad1951a3c4dc5603cea0f	Fatal Fire	n	t	\N
 933c8182650ca4ae087544beff5bb52d	Viscera	y	t	\N
 e3de2cf8ac892a0d8616eefc4a4f59bd	Oceano	y	t	\N
@@ -6495,6 +6496,9 @@ bb93310a20f887ce4d448fc19c551ebd	ea0f20d1ac303bd3d1bba36b14806fc7
 e6624ef1aeab84f521056a142b5b2d12	ea0f20d1ac303bd3d1bba36b14806fc7
 eb0a191797624dd3a48fa681d3061212	ea0f20d1ac303bd3d1bba36b14806fc7
 7273f43370c997e670042405c252b5b5	ea0f20d1ac303bd3d1bba36b14806fc7
+e7a227585002db9fee2f0ed56ee5a59f	29052dac4228ea231861da0c37d1903a
+e039d55ed63a723001867bc4eb842c00	29052dac4228ea231861da0c37d1903a
+ec41b630150c89b30041d46b03f1da42	29052dac4228ea231861da0c37d1903a
 \.
 
 
@@ -9142,6 +9146,7 @@ bd9cf13626fb2b51e085c7d81fdb8c2f	European Vacation Tour 2026	2026-11-11	051fa36e
 fa32840c7df40feaac6f3948d1f21fdf	Butcher Fest XII	2026-11-13	bb70894bd8b00178cf29116a060ea1ca	0	19.0	2	\N	f	\N
 6dc81e2abcdbce4caf20632e8123608b	The Dread Unvelied	2026-11-14	60a813acedaeaedc4325cdc636dbcb72	0	20.0	2	\N	f	\N
 ea0f20d1ac303bd3d1bba36b14806fc7	Camping for Musical Destructuion 2026	2026-12-05	99b522e44d05813118dcf562022b4a2a	0	46.30	2	\N	f	\N
+29052dac4228ea231861da0c37d1903a	Endseeker - Farewell-Show 2026	2026-12-12	0683970416d1a0af9afaabefc4eb24f2	0	0.0	2	\N	f	\N
 \.
 
 
@@ -9631,5 +9636,5 @@ REFRESH MATERIALIZED VIEW music.mv_musical_info;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict yHbGQfHd2b7b2XsV5onHaaNDABitPZazFhVOPUSoIuV2p2oPKDPxRfA1wotHxm9
+\unrestrict 7VrtfcuiRy1C67SnNuVvsFZHPGeTEmRUsJmzBlt9Olz9m4k8Aw2rRW6vN9AV6Sn
 
