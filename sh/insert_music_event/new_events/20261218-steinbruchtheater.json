@@ -1,0 +1,30 @@
+{
+  "event": {
+    "name": "20 Years Pentarium mit Agathodaimon & Precipitation",
+    "date": "2026-12-18",
+    "placeName": "Mühltal (Steinbruch Theater)",
+    "persons": 2,
+    "price": 20.0,
+    "duration": 0,
+    "note": null
+  },
+  "bands": [
+    {
+      "name": "Agathodaimon",
+      "isNew": false
+    },
+    {
+      "name": "Pentarium",
+      "isNew": false
+    },
+    {
+      "name": "Preciptation",
+      "isNew": true,
+      "likes": "m",
+      "active": true,
+      "countryIds": ["DEU"],
+      "genres": ["Metalcore", "Melodic Death Metal"],
+      "note": null
+    }
+  ]
+}
